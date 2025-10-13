@@ -1,0 +1,619 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- bootstrap cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap-grid.min.css" integrity="sha512-i1b/nzkVo97VN5WbEtaPebBG8REvjWeqNclJ6AItj7msdVcaveKrlIIByDpvjk5nwHjXkIqGZscVxOrTb9tsMA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- cdn owl carosoul -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .products{
+            width:100%;
+            height:100%;
+            position:relative;
+        }
+        .products-card{
+            width:300px;
+            height: 450px;
+            background-color: var(--bg-2);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+        .products-card .products-card-img {
+            width: 100%;
+            height: 320px;
+            overflow: hidden;
+            object-fit: contain;
+        }
+        .products-card-img img{
+            width:100%;
+            /* height:100% */
+        }
+        .product-card-content{
+            width:100%;
+            height:130px;
+            display: flex;align-items: flex-start;
+            flex-direction: column;
+            justify-content: center;
+            /* color:var(--ft-1); */
+            padding:8px;
+        }
+        .product-card-content p{
+          font-size: 14px;
+        }
+        .product-card-content p span{
+          font-size: 18px;
+        }
+        .product-card-content p span.strike{
+          text-decoration: line-through;
+          margin:8px 0;
+          margin-right:12px;
+          font-size: 14px;
+        }
+        .filter-tab{
+            margin:0 0  40px;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            /* border:1px solid var(--bg-4); */
+        }
+        .filter-tab li{
+            border:1px solid var(--bg-4); 
+            text-align: center;
+            padding:15px 30px;
+            display: block;
+            cursor:pointer;
+            /* border-right:1px solid var(--bg-4); */
+        }
+        .filter-tab li.active {
+            background-color: #333;
+            color: #fff;
+            cursor: default;
+        }
+        .display-none{
+            display:none !important;
+        }
+
+    </style>
+</head>
+<body>
+    <section class="product-section">
+        <div class="container">
+          <!-- Section Heading -->
+          <div class="row heading">
+            <p></p>
+            <h2 class="prata-regular">Our Latest Collections</h2>
+            <p></p>
+          </div>
+      
+          <!-- Filter Tabs -->
+          <div class="container-fluid">
+            <ul class="row filter-tab" style="list-style: none; padding: 0;">
+              <!-- Optional: Add an "All" tab -->
+               <li class="col-lg-1" style="border:none;"></li>
+              <li class="col-lg-2 active" id="bed">Beds</li>
+              <li class="col-lg-2" id="chair">Chair</li>
+              <li class="col-lg-2" id="sofa">Sofa</li>
+              <li class="col-lg-2" id="console">Console</li>
+              <li class="col-lg-2" id="table">Table</li>
+              <li class="col-lg-1" style="border:none;"></li>
+            </ul>
+          </div>
+      
+          <!-- Products List 1 -->
+          <div class="products bed owl-carousel"> <!-- Removed 'owl-carousel' if filtering manually -->
+            <!-- Product Card 1 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/bed/b1.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1200</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 2 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/bed/b2.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1500</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 3 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/bed/b3.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>500</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 4 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/bed/b4.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1800</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 5 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/bed/b5.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>800</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 6 -  -->
+            <div class="products-card ">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/bed/b6.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1300</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 7 -  -->
+            <div class="products-card ">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/bed/b7.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1600</p>
+              </div>
+            </div>
+            <!-- Product Card 8 -  -->
+            <div class="products-card ">
+                <div class="products-card-img">
+                  <a class="product__items--link" href="#">
+                    <img src="assets/bed/b8.jpg" alt=" Product">
+                  </a>
+                </div>
+                <div class="product-card-content">
+                  <p><span>$</span>1600</p>
+                </div>
+            </div>
+            <!-- Product Card 9 -  -->
+            <div class="products-card ">
+                <div class="products-card-img">
+                  <a class="product__items--link" href="#">
+                    <img src="assets/bed/b9.jpg" alt=" Product">
+                  </a>
+                </div>
+                <div class="product-card-content">
+                  <p><span>$</span>1600</p>
+                </div>
+            </div>
+          </div>
+          <!-- Products List 2 -->
+          <div class="products table display-none owl-carousel "> <!-- Removed 'owl-carousel' if filtering manually -->
+            <!-- Product Card 1 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/table/t1.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1200</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 2 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/table/t2.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1500</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 3 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/table/t3.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>500</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 4 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/table/t4.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1800</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 5 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/table/t5.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>800</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 6 -  -->
+            <div class="products-card ">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/table/t6.jpg "alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1300</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 7 -  -->
+            <div class="products-card ">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/table/t6.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1600</p>
+              </div>
+            </div>
+          </div>
+          <!-- Products List 3-->
+          <div class="products console display-none owl-carousel"> <!-- Removed 'owl-carousel' if filtering manually -->
+            <!-- Product Card 1 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/console/co1.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1200</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 2 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/console/co2.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1500</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 3 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/console/co3.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>500</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 4 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/console/co4.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1800</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 5 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/console/co5.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>800</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 6 -  -->
+            <div class="products-card ">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/console/co6.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1300</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 7 -  -->
+            <div class="products-card ">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/console/co7.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1600</p>
+              </div>
+            </div>
+            <!-- Product Card 8 -  -->
+            <div class="products-card ">
+                <div class="products-card-img">
+                  <a class="product__items--link" href="#">
+                    <img src="assets/console/co8.jpg" alt=" Product">
+                  </a>
+                </div>
+                <div class="product-card-content">
+                  <p><span>$</span>1600</p>
+                </div>
+              </div>
+          </div>
+          <!-- Products List  4-->
+          <div class="products chair display-none owl-carousel"> <!-- Removed 'owl-carousel' if filtering manually -->
+            <!-- Product Card 1 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/chair/c10.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1200</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 2 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/chair/c11.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1500</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 3 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/chair/c12.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>500</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 4 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/chair/c5.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1800</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 5 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/chair/c7.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>800</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 6 -  -->
+            <div class="products-card ">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/chair/c8.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1300</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 7 -  -->
+            <div class="products-card ">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/chair/c21.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1600</p>
+              </div>
+            </div>
+          </div>
+          <!-- Products List  4-->
+          <div class="products sofa display-none owl-carousel"> <!-- Removed 'owl-carousel' if filtering manually -->
+            <!-- Product Card 1 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/sofa/s1.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1200</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 2 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/sofa/s2.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1500</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 3 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/sofa/s3.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>500</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 4 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/sofa/s4.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1800</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 5 -  -->
+            <div class="products-card  all">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/sofa/s5.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>800</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 6 -  -->
+            <div class="products-card ">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/sofa/s6.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1300</p>
+              </div>
+            </div>
+      
+            <!-- Product Card 7 -  -->
+            <div class="products-card ">
+              <div class="products-card-img">
+                <a class="product__items--link" href="#">
+                  <img src="assets/sofa/s7.jpg" alt=" Product">
+                </a>
+              </div>
+              <div class="product-card-content">
+                <p><span>$</span>1600</p>
+              </div>
+            </div>
+            <!-- Product Card 8 -  -->
+            <div class="products-card ">
+                <div class="products-card-img">
+                  <a class="product__items--link" href="#">
+                    <img src="assets/sofa/s8.jpg" alt=" Product">
+                  </a>
+                </div>
+                <div class="product-card-content">
+                  <p><span>$</span>1600</p>
+                </div>
+            </div>
+
+            <!-- Product Card 9 -  -->
+            <div class="products-card ">
+                <div class="products-card-img">
+                  <a class="product__items--link" href="#">
+                    <img src="assets/sofa/s9.jpg" alt=" Product">
+                  </a>
+                </div>
+                <div class="product-card-content">
+                  <p><span>$</span>1600</p>
+                </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <div class="container" style="padding-bottom:30px;">
+      <div class="products-card  all">
+        <div class="products-card-img">
+          <a class="product__items--link" href="#">
+            <img src="assets/bed/b1.jpg" alt=" Product">
+          </a>
+        </div>
+        <div class="product-card-content">
+          <h4>Lorem, ipsum dolor.</h4>
+          <p><span class="strike">$800</span><span>$1200</span></p>
+          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Libero dolores reiciendis voluptatibus!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- script of owl -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="js/owl.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anand Interiors</title>
+
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <!-- bootstrap cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap-grid.min.css"
+    integrity="sha512-i1b/nzkVo97VN5WbEtaPebBG8REvjWeqNclJ6AItj7msdVcaveKrlIIByDpvjk5nwHjXkIqGZscVxOrTb9tsMA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- fontawesome cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+  <!-- cdn owl carosoul -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+    integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+    integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .products .owl-nav{
+      width:100%;
+      margin-top:40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .products .owl-nav .owl-next, .products .owl-nav .owl-prev{
+      width:60px;
+      height:40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-right:12px;
+      border:1px solid grey;
+    }
+    
+    .active-links{
+      color:violet !important;
+    }
+
+
+  </style>
+</head>
+
+<body >
+  <!-- HEADER STARTS HERE -->
+  <div class="whatsapp">
+    <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+  <div class="call">
+    <a href=""><i class="fa-solid fa-phone-volume"></i></a>
+  </div>
+  <header>
+    <div class="top-header d-flex justify-content-end" id="top-header">
+      <div class="info d-flex ">
+        <p><a href=""><i class="fa-solid fa-phone"></i>+91 9899-324-999</a></p>
+        <p><a href=""><i class="fa-solid fa-envelope"></i>info@anandinteriors.in</a></p>
+        <p><a href=""><i class="fa-solid fa-location-dot"></i>Block - E, Sheetla Colony, Gurgaon Rural, Gurugram, Haryana 122001</a></p>
+    </div>
+    </div>
+    <div class="bottom-header" id="bottom-header">
+      
+      <nav class="d-flex justify-content-between">
+        
+        <!-- <ul class="navbar d-flex align-self-center">
+                  <li><a href="">Home</a></li>
+                  <li><a href="">About Us</a></li>
+                  <li><a href="">Contact Us</a></li>
+              </ul> -->
+        <div class="header-logo">
+          <a href="index.html"><img src="assets/images/logo.png" alt=""></a>
+        </div>
+
+        <button class="hamburger desktop-none">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="navbar nav-none">
+          <div class="cross desktop-none">
+            x
+          </div>
+          <div class="header-logo height-logo desktop-none">
+            <a href="index.html"><img src="assets/images/logo.png" alt=""></a>
+          </div>
+          <li><a href="index.html" class="active-links">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+
+          <li><a href="modular-kitchen.html">Modular Kitchen</a></li>
+          <li><a href="modular-wardrobe.html">Modular Wardrobe</a></li>
+          <li class="sub">
+            <a href="modular-furniture.html">Modular Furniture</a>
+            <ul class="submenu">
+              <li><a href="tv-units.html">TV Units</a></li>
+              <li><a href="vanity.html">Vanity</a></li>
+            </ul>
+          </li>
+          
+          <div class="col-12 side-bar-info ">
+            <img src="assets/images/contact-us.jpg" alt="contact Us sofa" width="width:100%; height:100%;">
+            <Address><span>Address:</span>90, Sheetla Mata Mandir Rd, near Petrol Pump, opp. Invitation Garden,
+                Block - E,
+                Sheetla Colony, Gurgaon Rural, Gurugram, Haryana 122001</Address>
+            <div class="contact-info">
+                <a href=""><i class="fa-solid fa-phone"></i>+91 9899-324-999</a>
+                <a href=""><i class="fa-solid fa-envelope"></i>info@anandinteriors.in</a>
+            </div>
+
+            <div class="social-media">
+                <a href="https://www.instagram.com/anandinteriorsindia/"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/anandinteriorsggn/"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+        </div>
+        <li ><a href="contact.html" class="contact-us-nav">Contact Us</a></li>
+        </ul>
+
+      </nav>
+      
+    </div>
+  </header>
+  <!-- blog section starts here -->
+  <section class="blog">
+    <div class="container">
+      <div class="row heading">
+        <p></p>
+        <h2 class="prata-regular">Latest Post From Blog</h2>
+        <p></p>
+      </div>
+      <div class="row blog-container">
+        <!-- 1 -->
+        <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+          <div class="blog-card">
+            <div class="blog-img">
+              <a href="">
+                <img src="assets/currently_used/blog7.jpg" alt="">
+              </a>
+            </div>
+            <div class="blog-content">
+              <div class="blog-icon">
+                <div class="blog-cal"><i class="fa-regular fa-user"></i>Anand Interiors</div>
+                <div class="blog-cal"><i class="fa-regular fa-calendar-days"></i>October 10, 2024</div>
+              </div>
+              <p>The Art Of Craftmenship: Behind the scenes at Anand Interiors</p>
+              <a href="" class="button-p">Read More</a>
+            </div>
+          </div>
+        </div>
+        <!-- 2 -->
+        <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+          <div class="blog-card">
+            <div class="blog-img">
+              <a href="">
+                <img src="assets/currently_used/blog5.jpg" alt="">
+              </a>
+            </div>
+            <div class="blog-content">
+              <div class="blog-icon">
+                <div class="blog-cal"><i class="fa-regular fa-user"></i>Anand Interiors</div>
+                <div class="blog-cal"><i class="fa-regular fa-calendar-days"></i>October 10, 2024</div>
+              </div>
+              <p>The Art Of Craftmenship: Behind the scenes at Anand Interiors</p>
+              <a href="" class="button-p">Read More</a>
+            </div>
+          </div>
+        </div>
+        <!-- 3 -->
+        <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+          <div class="blog-card">
+            <div class="blog-img">
+              <a href="">
+                <img src="assets/currently_used/blog6.jpg" alt="">
+              </a>
+            </div>
+            <div class="blog-content">
+              <div class="blog-icon">
+                <div class="blog-cal"><i class="fa-regular fa-user"></i>Anand Interiors</div>
+                <div class="blog-cal"><i class="fa-regular fa-calendar-days"></i>October 10, 2024</div>
+              </div>
+              <p>The Art Of Craftmenship: Behind the scenes at Anand Interiors</p>
+              <a href="" class="button-p">Read More</a>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+  <!-- blog section ends here -->
+
+  <!-- footer section starts here -->
+  <footer>
+    <div class="container">
+      <div class="row top-footer">
+        <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12">
+          <div class="footer-logo">
+            <img src="assets/images/logo.png" alt="">
+          </div>
+          <p><span>Address:</span>90, Sheetla Mata Mandir Rd, near Petrol Pump, opp. Invitation Garden, Block - E,
+            Sheetla Colony, Gurgaon Rural, Gurugram, Haryana 122001</p>
+          <div class="social-media">
+            <a href="https://www.instagram.com/anandinteriorsindia/"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/anandinteriorsggn/"><i class="fa-brands fa-facebook"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-3 col-sm-6 col-xs-6 ">
+          <h3 class="prata-regular">Our Services</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact US</a></li>
+            <li><a href="vanity.html">Vanity</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-3 col-sm-6 col-xs-6 ">
+          <h3 class="prata-regular">Quick Links</h3>
+          <ul>
+            <li><a href="tv-units.html">TV Units</a></li>
+            <li><a href="modular-kitchen.html">Modular Kitchen</a></li>
+            <li><a href="modular-wardrobe.html">Modular Wardrobe</a></li>
+            <li><a href="">Office Furniture</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12">
+          <h3 class="prata-regular">Newsletter</h3>
+          <p>Get updates by subscribe our weekly newsletter</p>
+          <div class="newsletter">
+            <input type="email" name="email" id="email" placeholder="Enter your email address">
+            <a href="">Submit <i class="fa-solid fa-paper-plane"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr color="#cd9f47;" style="height:1px;opacity:0.2;" />
+      <div class="bottom-footer">
+        Copyright © 2025 Anand Interiors. All Rights Reserved. Design By <a href="">Rantechnology</a>
+      </div>
+    </div>
+  </footer>
+  <!-- script -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.min.js"
+    integrity="sha512-ykZ1QQr0Jy/4ZkvKuqWn4iF3lqPZyij9iRv6sGqLRdTPkY69YX6+7wvVGmsdBbiIfN/8OdsI7HABjvEok6ZopQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- script of owl -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+    integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <script src="js/owl.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
